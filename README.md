@@ -48,7 +48,7 @@ the drawn cursor, so you can compare them on your own PC.
 - When you alt-tab, the normal Windows cursor comes back.
 - Works with both DLSS and FSR frame generation.
 
-[b]Game crashing with Nvidia frame gen or Reflex?[/b] This is a known issue with the game for some players, not caused by this mod. Adding [b]-noStreamline[/b] to the game's launch options in Steam may stop it. You won't be able to use Nvidia frame gen, but DLSS upscaling, Reflex and AMD (FSR) frame gen still work.
+**Game crashing with Nvidia frame gen or Reflex?** This is a known issue with the game for some players, not caused by this mod. Adding **-noStreamline** to the game's launch options in Steam may stop it. You won't be able to use Nvidia frame gen, but DLSS upscaling, Reflex and AMD (FSR) frame gen still work.
 
 ## Building from source
 
